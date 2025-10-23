@@ -1,0 +1,4 @@
+project_id = "kejhdbstvhewuhseuoql"
+
+[functions.scrape-jobs]
+verify_jwt = false
